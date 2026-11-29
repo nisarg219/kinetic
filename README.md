@@ -125,7 +125,7 @@ and the records will start arriving from yesterday until the latest one on the s
 
 ### consuming by arn
 
-a stream can be identified by its ARN instead of its name, which also allows consuming a stream from a different aws account (cross account), as long as the consumer's credentials are allowed to do so (e.g. via an assumed role):
+a stream can be identified by its ARN instead of its name, which also allows consuming a stream from a different aws account (cross account), when access is granted by a [resource-based policy on the stream](https://docs.aws.amazon.com/streams/latest/dev/resource-based-policy-examples.html):
 
 ```clojure
 => (def consumer
